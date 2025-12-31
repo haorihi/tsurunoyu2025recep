@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  /* 温かみのあるライトモードカラーパレット */
+  --color-bg: #FDFBF7;
+  --color-bg-warm: #FFF8F0;
+  --color-bg-cream: #F5EFE6;
+
+  /* 温泉をイメージしたアクセントカラー */
+  --color-primary: #C4956A;
+  --color-primary-deep: #A67B4F;
+  --color-accent: #E8976B;
+  --color-accent-soft: #F0C4A8;
+
+  /* テキストカラー */
+  --color-text: #2D2926;
+  --color-text-secondary: #5C524C;
+  --color-text-muted: #8B8178;
+
+  /* 補助カラー */
+  --color-border: #E8E0D8;
+  --color-shadow: rgba(45, 41, 38, 0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 2;
+}
+
+/* モバイル向け余白の最適化 */
+@media (max-width: 768px) {
+  body {
+    line-height: 2.2;
+  }
+
+  p {
+    margin-bottom: 1.5em;
+  }
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* 日本語テキストの最適化 */
+h1, h2, h3, h4, h5, h6 {
+  font-feature-settings: "palt";
+  letter-spacing: 0.05em;
+}
